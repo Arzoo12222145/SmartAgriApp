@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">स्मार्टएग्री2</string>
+    <string name="email">ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login">लॉग इन करें</string>
+    <string name="language">भाषा</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="select_image">छवि चुनें</string>
+    <string name="disease">रोग:</string>
+    <string name="suggestions">सुझाव:</string>
+    <string-array name="languages">
+        <item>English</item>
+        <item>हिंदी</item>
+    </string-array>
+</resources>
